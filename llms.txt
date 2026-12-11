@@ -1,0 +1,38 @@
+# Kertik
+
+> Kertik is an honest focus timer and task book for Android. It records the time you
+> actually worked: after a long break it asks whether the break really was that long
+> instead of counting it as work, and unfinished tasks stay in the record with their reason.
+> Each session is shown as a short voyage on a painted sea, ending with a catch.
+
+Developer: Yusuf Günay (solo developer, Türkiye)
+Platform: Android only, no iOS version
+Distribution: closed beta on Google Play (no public listing yet)
+Price at release: every feature free for 14 days, then a single one-time purchase; no subscription, no ads
+Languages: app in 15 languages; this site in English and Turkish
+
+## What it does
+
+- Stopwatch or pomodoro. Several tasks inside one session; the time is split between them.
+- After a long break: "your break lasted 41 min, right?" with three answers (it was, I came back
+  earlier, I didn't come back so end the session where the break began).
+- After a long session it asks once; during a session it never interrupts.
+- Tasks have three states: done, not done, and didn't happen. A task that didn't happen keeps
+  its reason (ran out of time, no energy, something came up) and can move to tomorrow.
+- Every record can be edited later, minute by minute.
+- The voyage: a session starts at the jetty, the sails fill, near the end a line goes out and the
+  catch goes into a catch book of Aegean fish (26 species) and 8 tale fish. Tale fish come to how
+  you work, for example the Notch sea bass comes to sessions where every break ended on time.
+- Two home screen widgets: a control widget (start, break, finish) and a wall of the last 30 days.
+- Works offline and needs no account. Backup is optional.
+
+## Deliberately missing
+
+Streaks, badges, points, levels, social feeds, motivational notifications, ads, subscriptions, accounts.
+
+## Pages
+
+- [Kertik (English)](https://yusufgunay-esq.github.io/kertik-site/): product page
+- [Kertik (Türkçe)](https://yusufgunay-esq.github.io/kertik-site/tr/): ürün sayfası
+- [Privacy policy](https://yusufgunay-esq.github.io/kertik-site/privacy/)
+- [Günay Studio](https://yusufgunay-esq.github.io/): other apps by the same developer

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kertik: Android için dürüst odak sayacı</title>
+<meta name="description" content="Kertik, gerçekten çalıştığın süreyi yazan bir odak sayacı. Sen çalıştıkça tekne limandan açılır, oltaya balık gelir. Android için, hesap gerekmez.">
+<meta name="google-site-verification" content="google59dbc243f88f3da4">
+<meta name="theme-color" content="#F5EEE2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12142A" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://yusufgunay-esq.github.io/kertik-site/tr/">
+<link rel="alternate" hreflang="en" href="https://yusufgunay-esq.github.io/kertik-site/">
+<link rel="alternate" hreflang="tr" href="https://yusufgunay-esq.github.io/kertik-site/tr/">
+<link rel="alternate" hreflang="x-default" href="https://yusufgunay-esq.github.io/kertik-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kertik">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Kertik: Android için dürüst odak sayacı">
+<meta property="og:description" content="Kertik, gerçekten çalıştığın süreyi yazan bir odak sayacı. Sen çalıştıkça tekne limandan açılır, oltaya balık gelir. Android için, hesap gerekmez.">
+<meta property="og:url" content="https://yusufgunay-esq.github.io/kertik-site/tr/">
+<meta property="og:image" content="https://yusufgunay-esq.github.io/kertik-site/assets/img/og-tr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Boyalı bir denizde şafakta açılan yelkenli ve yanında: dürüst bir odak sayacı.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kertik: Android için dürüst odak sayacı">
+<meta name="twitter:description" content="Kertik, gerçekten çalıştığın süreyi yazan bir odak sayacı. Sen çalıştıkça tekne limandan açılır, oltaya balık gelir. Android için, hesap gerekmez.">
+<meta name="twitter:image" content="https://yusufgunay-esq.github.io/kertik-site/assets/img/og-tr.jpg">
+<link rel="icon" href="../assets/img/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../assets/fonts/kertik-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="../assets/img/deniz-safak-1600.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="../assets/img/deniz-safak-dik.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://yusufgunay-esq.github.io/kertik-site/#website",
+      "url": "https://yusufgunay-esq.github.io/kertik-site/",
+      "name": "Kertik",
+      "inLanguage": [
+        "en",
+        "tr"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Kertik",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android",
+      "url": "https://yusufgunay-esq.github.io/kertik-site/tr/",
+      "image": "https://yusufgunay-esq.github.io/kertik-site/assets/img/icon-512.png",
+      "description": "Kertik, gerçekten çalıştığın süreyi yazan bir odak sayacı. Sen çalıştıkça tekne limandan açılır, oltaya balık gelir. Android için, hesap gerekmez.",
+      "inLanguage": "tr",
+      "sameAs": [
+        "https://github.com/yusufgunay-esq/kertik-site"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/PreOrder",
+        "description": "Google Play kapalı betası boyunca ücretsiz. Yayında: 14 gün her şey açık ve ücretsiz, sonra tek seferlik satın alma. Abonelik ve reklam yok."
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Yusuf Günay",
+        "url": "https://github.com/yusufgunay-esq"
+      },
+      "featureList": [
+        "Kronometre ve pomodoro",
+        "Uzun molayı çalışma saymak yerine sorar",
+        "Görevlerde üçüncü durum: olmadı, nedeniyle kayıtta",
+        "Her kayıt dakika dakika düzeltilebilir",
+        "Her seans av defteri olan bir deniz seferi",
+        "Ana ekran widget'ları",
+        "Çevrimdışı çalışır, hesap gerekmez"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kertik nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Android için bir odak sayacı ve görev defteri. Gerçekten çalıştığın süreyi kaydeder, uzun molaları sessizce saymak yerine sorar ve her seansı sonunda bir av olan kısa bir deniz seferi olarak gösterir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Öteki odak uygulamalarından farkı ne?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Seni iyi göstermeye çalışmaz. Emin olmadığı süreyi çalışmaya saymaz, bitmeyen iş kaybolmaz nedeniyle kalır, korunacak seri ya da rozet yoktur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kronometre mi, pomodoro mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "İkisi de. Ucu açık çalışmalar için kronometre, ya da kendi süreni seçtiğin pomodoro. Bir seansın içinde işten işe geçebilirsin; süre işler arasında bölünür."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hesap ya da internet gerekiyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Kertik çevrimdışı çalışır ve hesap istemez. Yedekleme isteğe bağlıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ne kadar, ne zaman?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kertik şu anda Google Play'de kapalı betada. Yayına çıktığında 14 gün her şey açık ve ücretsiz, sonra tek seferlik bir satın alma. Abonelik ve reklam yok."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone sürümü var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Henüz yok. Kertik yalnız Android'de."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="atla" href="#ana">İçeriğe geç</a>
+
+<div class="gok" aria-hidden="true">
+  <picture>
+      <source media="(max-aspect-ratio: 4/5)" srcset="../assets/img/deniz-safak-dik.webp">
+      <img src="../assets/img/deniz-safak-1600.webp" srcset="../assets/img/deniz-safak-960.webp 960w, ../assets/img/deniz-safak-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" fetchpriority="high">
+    </picture>
+  <picture>
+      <source media="(max-aspect-ratio: 4/5)" srcset="../assets/img/deniz-gun-dik.webp">
+      <img src="../assets/img/deniz-gun-1600.webp" srcset="../assets/img/deniz-gun-960.webp 960w, ../assets/img/deniz-gun-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" loading="lazy" decoding="async">
+    </picture>
+  <picture>
+      <source media="(max-aspect-ratio: 4/5)" srcset="../assets/img/deniz-aksam-dik.webp">
+      <img src="../assets/img/deniz-aksam-1600.webp" srcset="../assets/img/deniz-aksam-960.webp 960w, ../assets/img/deniz-aksam-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" loading="lazy" decoding="async">
+    </picture>
+  <picture>
+      <source media="(max-aspect-ratio: 4/5)" srcset="../assets/img/deniz-gece-dik.webp">
+      <img src="../assets/img/deniz-gece-1600.webp" srcset="../assets/img/deniz-gece-960.webp 960w, ../assets/img/deniz-gece-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="" loading="lazy" decoding="async">
+    </picture>
+</div>
+
+<div class="cetvel" aria-hidden="true"><span class="cetvel__saat">05:40</span><div class="cetvel__ciz"></div></div>
+
+<header class="ust">
+  <div class="ust__ic">
+    <a class="marka" href="./" aria-label="Kertik">
+      <img src="../assets/img/icon-192.png" width="34" height="34" alt="">
+      <span>Kertik</span>
+    </a>
+    <nav class="gez" aria-label="Bölümler">
+      <a href="#kayit">Dürüst kayıt</a>
+      <a href="#sefer">Sefer</a>
+      <a href="#av">Av defteri</a>
+      <a href="#sss">Sorular</a>
+    </nav>
+    <div class="ust__son">
+      <a class="dil" href="../" hreflang="en" lang="en">English</a>
+    </div>
+  </div>
+</header>
+
+<main id="ana">
+  <section class="giris" data-vakit="0" data-dk="340">
+    <div class="giris__ic">
+      <div>
+        <p class="ust-not">Odak sayacı · Android</p>
+        <h1>Dürüst bir<br>odak sayacı.</h1>
+        <p class="giris__yazi">Kertik, çalıştığını sandığın süreyi değil, gerçekten çalıştığın süreyi yazar. Sen çalışırken tekne iskeleden ayrılır, oltaya bir şey gelir.</p>
+        <div class="sira">
+          <a class="dugme dugme--ana" href="#kayit">Nasıl saydığını gör</a>
+          <span class="durum">Google Play'de kapalı beta</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kagit" id="kayit" data-vakit="0.55" data-dk="530">
+    <div class="ic">
+      <div class="bas r">
+        <h2>Molan 41 dakika sürdü.<br>Doğru mu?</h2>
+        <p>Çoğu sayaç sen yokken saymaya devam eder ve hepsini çalışma diye yazar. Kertik uzun molayı fark eder ve döndüğünde bir kez sorar. Kayda yalnız senin cevabın girer.</p>
+      </div>
+      <div class="kayit r" data-demo='{&quot;sa&quot;:&quot;sa&quot;,&quot;dk&quot;:&quot;dk&quot;,&quot;not&quot;:{&quot;bekle&quot;:&quot;Tek seans, 10:02 ile 11:54 arası. Bir cevap seç.&quot;,&quot;dogru&quot;:&quot;Dediğin gibi yazıldı: 1sa 11dk çalışma, 41 dakika mola.&quot;,&quot;erken&quot;:&quot;Kertik ne zaman döndüğünü sorar. 15. dakikada dersen gerisi çalışma sayılır.&quot;,&quot;donmedim&quot;:&quot;Seans molanın başladığı yerde kapanır. 41 dakika kayıtta kalır ama çalışma sayılmaz.&quot;}}'>
+        <div class="soru" role="group" aria-labelledby="soru-bas">
+          <p class="soru__bas" id="soru-bas">molan 41dk sürdü</p>
+          <p class="soru__alt">doğru mu?</p>
+          <button class="secenek" type="button" data-cevap="dogru" aria-pressed="false">doğru, 41dk mola verdim</button>
+          <button class="secenek" type="button" data-cevap="erken" aria-pressed="false">daha erken döndüm</button>
+          <button class="secenek" type="button" data-cevap="donmedim" aria-pressed="false">dönmedim, seansı mola başında bitir</button>
+        </div>
+        <div class="defter">
+          <p class="defter__durum" aria-live="polite">Tek seans, 10:02 ile 11:54 arası. Bir cevap seç.</p>
+          <div class="defter__satir" data-satir="is"><span class="defter__ad">çalışma</span><span class="cubuk cubuk--is"><i></i></span><span class="defter__sayi">0dk</span></div>
+          <div class="defter__satir" data-satir="mola"><span class="defter__ad">mola</span><span class="cubuk cubuk--mola"><i></i></span><span class="defter__sayi">0dk</span></div>
+          <div class="defter__satir" data-satir="yok"><span class="defter__ad">çalışmaya sayılmayan</span><span class="cubuk cubuk--yok"><i></i></span><span class="defter__sayi">0dk</span></div>
+          <p class="defter__rakip">Sormayan bir sayaç şunu yazardı: <s>1sa 52dk</s> çalışma.</p>
+        </div>
+      </div>
+      <div class="uc">
+        <div class="r"><h3>Bir kez, sonunda sorar.</h3><p>Seans sürerken hiç araya girmez. Uzun bir seans bittiğinde tek bir soru gelir.</p></div>
+        <div class="r"><h3>Oldu, olmadı, yapılmadı.</h3><p>Bitmeyen iş silinmez. Nedeniyle birlikte kayıtta kalır: zaman yetmedi, enerjim yoktu, başka şey çıktı.</p></div>
+        <div class="r"><h3>Her dakika düzeltilebilir.</h3><p>Kronometre ya da pomodoro. Seansın içinde işten işe geç, kaydı sonradan dakika dakika düzelt.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="pencere" data-vakit="1" data-dk="730">
+    <p class="pencere__not r"><strong>Gök senin saatine bakar.</strong><span>Şafak, öğle, akşam ve gece: deniz, çalıştığın saatin rengine bürünür.</span></p>
+  </div>
+
+  <section class="kagit" id="sefer" data-vakit="1.35" data-dk="900">
+    <div class="ic sefer-ic">
+      <div>
+        <div class="bas r">
+          <h2>Sen çalış, tekne açılsın.</h2>
+          <p>Beslenecek, kaybedilecek bir şey yok. Sefer, seansının denizden görünüşü.</p>
+        </div>
+        <ol class="sefer r">
+          <li><b>İskele</b><span>Seansı başlat, tekne halatını çözer.</span></li>
+          <li><b>Açık deniz</b><span>Devam ettikçe yelkenler dolar. Yunuslar, martılar, uzakta bir ada.</span></li>
+          <li><b>Olta</b><span>Sona doğru yelken sarılır, olta denize atılır.</span></li>
+          <li><b>Av</b><span>Seansı bitir, oltaya ne geldiyse av defterine girer.</span></li>
+        </ol>
+      </div>
+      <figure class="telefon r">
+        <img src="../assets/img/uygulama-tr.webp" width="600" height="1298" alt="Kertik sayaç ekranı: şafakta ahşap iskeleye bağlı yelkenlinin üstünde 00:00." loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <section class="kagit" id="av" data-vakit="1.7" data-dk="1030">
+    <div class="ic">
+      <div class="bas r">
+        <h2>Bazı balıklar yalnız<br>dürüst saatlere gelir.</h2>
+        <p>Av defterinde Ege balıkları ve bir avuç masal balığı var. Masal balıkları satın alınmaz, kilitle açılmaz. Çalışma biçimine gelir.</p>
+        <p class="balik-sayi">26 tür · 8 masal balığı</p>
+      </div>
+      <ul class="baliklar">
+        <li class="balik r"><img src="../assets/img/balik-kertik-levrek.webp" width="384" height="160" alt="" loading="lazy" decoding="async"><b lang="tr">Kertik Levreği</b><span>Her molasından zamanında dönene gelir. Sırtında o kertikleri taşır.</span></li>
+        <li class="balik r"><img src="../assets/img/balik-saat-cipura.webp" width="384" height="160" alt="" loading="lazy" decoding="async"><b lang="tr">Saat Pullu Çipura</b><span>Sonuna kadar tutulmuş, onay bekleyen dakikası kalmamış bir pomodoroya.</span></li>
+        <li class="balik r"><img src="../assets/img/balik-sabir-orfoz.webp" width="384" height="160" alt="" loading="lazy" decoding="async"><b lang="tr">Sabır Orfozu</b><span>Kalkmadan, tek oturuşta doksan dakika.</span></li>
+        <li class="balik r"><img src="../assets/img/balik-murekkep-lufer.webp" width="384" height="160" alt="" loading="lazy" decoding="async"><b lang="tr">Mürekkep Lüferi</b><span>Yalnız gece geç saatte çalışanlara görünür.</span></li>
+        <li class="balik r"><img src="../assets/img/balik-kalem-zargana.webp" width="384" height="160" alt="" loading="lazy" decoding="async"><b lang="tr">Kalem Zargana</b><span>Güneş doğmadan oltaya gelir.</span></li>
+        <li class="balik r"><img src="../assets/img/balik-yakamoz-istavrit.webp" width="384" height="160" alt="" loading="lazy" decoding="async"><b lang="tr">Yakamoz İstavriti</b><span>Akşam suyunda, uzun oturanlara.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="pencere" data-vakit="2" data-dk="1160">
+    <p class="pencere__not r"><strong>Akşamüstü olta atılır.</strong><span>Gelen balık, saate ve seansın nasıl geçtiğine bağlı.</span></p>
+  </div>
+
+  <section class="kagit" id="yok" data-vakit="2.35" data-dk="1270">
+    <div class="ic ikili">
+      <div class="r">
+        <h2>Bilerek yok.</h2>
+        <p>Burada hiçbir şey seni geride hissettirmek için yapılmadı. Kertik eline aldığın bir alet; seni kendine çeken bir şey değil.</p>
+        <ul class="yok">
+          <li>Seri</li>
+          <li>Rozet</li>
+          <li>Puan</li>
+          <li>Dürtme bildirimi</li>
+          <li>Reklam</li>
+          <li>Abonelik</li>
+          <li>Hesap</li>
+        </ul>
+        <p>Çevrimdışı çalışır, hiçbir yere üye olmanı istemez. İki ana ekran widget'ı seansı başlatır, mola verdirir, bitirir ve son otuz gününü gösterir.</p>
+      </div>
+      <div class="fiyat r">
+        <div class="kertikler" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h3>On dört gün açık. Sonra bir kez.</h3>
+        <p>Kertik herkese açıldığında her şey 14 gün boyunca ücretsiz. Telefonunda yer hak ederse bir kez satın alırsın. Abonelik yok. Kayıtların ve yedeklerin her durumda senin; asla rehin alınmaz.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="kagit" id="sss" data-vakit="2.6" data-dk="1310">
+    <div class="ic">
+      <h2 class="r">Sorular</h2>
+      <div class="sss">
+        <details><summary>Kertik nedir?</summary><p>Android için bir odak sayacı ve görev defteri. Gerçekten çalıştığın süreyi kaydeder, uzun molaları sessizce saymak yerine sorar ve her seansı sonunda bir av olan kısa bir deniz seferi olarak gösterir.</p></details>
+        <details><summary>Öteki odak uygulamalarından farkı ne?</summary><p>Seni iyi göstermeye çalışmaz. Emin olmadığı süreyi çalışmaya saymaz, bitmeyen iş kaybolmaz nedeniyle kalır, korunacak seri ya da rozet yoktur.</p></details>
+        <details><summary>Kronometre mi, pomodoro mu?</summary><p>İkisi de. Ucu açık çalışmalar için kronometre, ya da kendi süreni seçtiğin pomodoro. Bir seansın içinde işten işe geçebilirsin; süre işler arasında bölünür.</p></details>
+        <details><summary>Hesap ya da internet gerekiyor mu?</summary><p>Hayır. Kertik çevrimdışı çalışır ve hesap istemez. Yedekleme isteğe bağlıdır.</p></details>
+        <details><summary>Ne kadar, ne zaman?</summary><p>Kertik şu anda Google Play'de kapalı betada. Yayına çıktığında 14 gün her şey açık ve ücretsiz, sonra tek seferlik bir satın alma. Abonelik ve reklam yok.</p></details>
+        <details><summary>iPhone sürümü var mı?</summary><p>Henüz yok. Kertik yalnız Android'de.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="son" data-vakit="3" data-dk="1360">
+  <div class="son__ic">
+    <h2 class="r">Otur. Tekne seni bekliyor.</h2>
+    <p class="durum">Kertik, Google Play'de kapalı betada.</p>
+    <div class="son__alt">
+      <p class="ithaf">Kardeşim Ahmet Latif Günay'a.</p>
+      <nav aria-label="Alt bilgi">
+        <a href="../privacy/">Gizlilik</a>
+        <a href="../" hreflang="en" lang="en">English</a>
+        <a href="https://yusufgunay-esq.github.io/">Günay Studio</a>
+        <a href="https://github.com/yusufgunay-esq/kertik-site">Sayfa kaynağı</a>
+        <span>© 2026 Yusuf Günay</span>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
