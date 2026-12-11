@@ -21,8 +21,9 @@ Languages: app in 15 languages; this site in English and Turkish
   its reason (ran out of time, no energy, something came up) and can move to tomorrow.
 - Every record can be edited later, minute by minute.
 - The voyage: a session starts at the jetty, the sails fill, near the end a line goes out and the
-  catch goes into a catch book of Aegean fish (26 species) and 8 tale fish. Tale fish come to how
-  you work, for example the Notch sea bass comes to sessions where every break ended on time.
+  catch goes into a catch book: 26 Aegean species in four tiers (common, rare, epic, legendary).
+  Deeper tiers open as the route grows (after 6, 24 and 70 fish), each species keeps a record
+  length, and some species come only at certain hours (dawn, dusk, night).
 - Two home screen widgets: a control widget (start, break, finish) and a wall of the last 30 days.
 - Works offline and needs no account. Backup is optional.
 

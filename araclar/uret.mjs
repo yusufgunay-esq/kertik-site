@@ -7,6 +7,12 @@ import { fileURLToPath } from "node:url";
 const KOK = join(dirname(fileURLToPath(import.meta.url)), "..");
 const URL = "https://yusufgunay-esq.github.io/kertik-site/";
 const STUDYO = "https://yusufgunay-esq.github.io/";
+const KATMAN = [
+  ["#8298A2", ["sardalya", "kefal", "izmarit", "uskumru", "istavrit", "isparoz", "kupez", "mirmir"], 8],
+  ["#2E96B4", ["cipura", "levrek", "barbun", "zargana", "sinarit", "kirlangic", "karagoz"], 5],
+  ["#D96034", ["palamut", "lufer", "mercan", "iskorpit", "fener", "orfoz"], 2],
+  ["#DF9E28", ["kilic", "aybaligi", "vatoz", "akya", "lahos"], 0],
+];
 const DEPO = "https://github.com/yusufgunay-esq/kertik-site";
 const BUGUN = new Date().toISOString().slice(0, 10);
 
@@ -52,16 +58,15 @@ const METIN = {
       ["Line out", "Near the end the sails come down and a line goes out."],
       ["Catch", "Finish, and whatever bites goes into your catch book."],
     ],
-    avH: "Some fish only come<br>to honest hours.",
-    avP: "The catch book holds Aegean fish and a handful of tale fish. Tale fish can't be bought or unlocked. They come to the way you work.",
-    avSayi: "26 species · 8 tale fish",
-    baliklar: [
-      ["kertik-levrek", "Kertik Levreği", "Notch sea bass", "Comes to those who return from every break on time. Its back is marked with the notches."],
-      ["saat-cipura", "Saat Pullu Çipura", "Clock-scaled bream", "A pomodoro finished in full, with nothing left to confirm."],
-      ["sabir-orfoz", "Sabır Orfozu", "Patience grouper", "Ninety minutes in one stretch, without getting up."],
-      ["murekkep-lufer", "Mürekkep Lüferi", "Ink bluefish", "Shows itself only to those who work late at night."],
-      ["kalem-zargana", "Kalem Zargana", "Pen garfish", "Bites before the sun is up."],
-      ["yakamoz-istavrit", "Yakamoz İstavriti", "Glow scad", "Evening water, for those who sit long."],
+    avH: "A catch book<br>to fill, fish by fish.",
+    avP: "Twenty-six Aegean species in four tiers, from common to legendary. The deeper tiers open only as your route across the Aegean grows, so the book can't be finished in a week.",
+    avNot: "An example book. The grey ones are still out there.",
+    katmanAd: ["Common", "Rare", "Epic", "Legendary"],
+    turAd: { sardalya: "Sardine", kefal: "Grey mullet", izmarit: "Picarel", uskumru: "Mackerel", istavrit: "Horse mackerel", isparoz: "Annular bream", kupez: "Bogue", mirmir: "Sand steenbras", cipura: "Gilt-head bream", levrek: "Sea bass", barbun: "Red mullet", zargana: "Garfish", kirlangic: "Tub gurnard", sinarit: "Dentex", karagoz: "Two-banded bream", mercan: "Pandora", palamut: "Bonito", iskorpit: "Scorpionfish", fener: "Anglerfish", lufer: "Bluefish", orfoz: "Grouper", kilic: "Swordfish", aybaligi: "Sunfish", vatoz: "Stingray", akya: "Leerfish", lahos: "Goldblotch grouper" },
+    avKural: [
+      ["Deeper water, rarer fish.", "Rare species start once six fish are in the book, epic ones after 24, legendary ones after 70."],
+      ["Every catch is measured.", "Each species keeps your record length. Beat it and the bucket marks it when you open it after the session."],
+      ["The hour matters.", "Some fish come at dawn, some at dusk, and some only to those still working at night."],
     ],
     aksam: ["A line goes out at dusk.", "The fish depends on the hour and on how the session went."],
     yokH: "Deliberately missing.",
@@ -81,7 +86,7 @@ const METIN = {
     ],
     sonH: "Sit down. The boat is waiting.",
     sonP: "Kertik is in closed beta on Google Play.",
-    gizlilik: "Privacy", studyo: "Günay Studio", kaynak: "Page source",
+    gizlilik: "Privacy", studyo: "Günay Studio", imza: "Made by <b>Günay Studio</b>", kaynak: "Page source",
     ithaf: "For my brother, Ahmet Latif Günay.",
     telif: "© 2026 Yusuf Günay",
   },
@@ -124,16 +129,15 @@ const METIN = {
       ["Olta", "Sona doğru yelken sarılır, olta denize atılır."],
       ["Av", "Seansı bitir, oltaya ne geldiyse av defterine girer."],
     ],
-    avH: "Bazı balıklar yalnız<br>dürüst saatlere gelir.",
-    avP: "Av defterinde Ege balıkları ve bir avuç masal balığı var. Masal balıkları satın alınmaz, kilitle açılmaz. Çalışma biçimine gelir.",
-    avSayi: "26 tür · 8 masal balığı",
-    baliklar: [
-      ["kertik-levrek", "Kertik Levreği", "", "Her molasından zamanında dönene gelir. Sırtında o kertikleri taşır."],
-      ["saat-cipura", "Saat Pullu Çipura", "", "Sonuna kadar tutulmuş, onay bekleyen dakikası kalmamış bir pomodoroya."],
-      ["sabir-orfoz", "Sabır Orfozu", "", "Kalkmadan, tek oturuşta doksan dakika."],
-      ["murekkep-lufer", "Mürekkep Lüferi", "", "Yalnız gece geç saatte çalışanlara görünür."],
-      ["kalem-zargana", "Kalem Zargana", "", "Güneş doğmadan oltaya gelir."],
-      ["yakamoz-istavrit", "Yakamoz İstavriti", "", "Akşam suyunda, uzun oturanlara."],
+    avH: "Balık balık dolan<br>bir av defteri.",
+    avP: "Dört katmanda yirmi altı Ege türü: yaygından efsaneviye. Derin katmanlar ancak Ege'deki rotan uzadıkça açılır; defter bir haftada bitmez.",
+    avNot: "Örnek bir defter. Gri olanlar hâlâ denizde.",
+    katmanAd: ["Yaygın", "Nadir", "Destansı", "Efsanevi"],
+    turAd: { sardalya: "Gümüş Sardalya", kefal: "Kıyı Kefali", izmarit: "Ege İzmariti", uskumru: "Çizgili Uskumru", istavrit: "Ege İstavriti", isparoz: "Çizgili İsparoz", kupez: "Küpeşte Küpez", mirmir: "Kumsal Mırmırı", cipura: "Altınkaş Çipura", levrek: "Ege Levreği", barbun: "Kızıl Barbun", zargana: "Gümüş Zargana", kirlangic: "Mavi Kırlangıç", sinarit: "Ege Sinariti", karagoz: "Kara Karagöz", mercan: "Derin Su Mercanı", palamut: "Açık Deniz Palamutu", iskorpit: "Kaya İskorpiti", fener: "Derin Fener Balığı", lufer: "Boğaz Lüferi", orfoz: "Kayalık Orfozu", kilic: "Ege Kılıç Balığı", aybaligi: "Gümüş Ay Balığı", vatoz: "Derin Su Vatozu", akya: "Açık Su Akyası", lahos: "Mercan Lahozu" },
+    avKural: [
+      ["Derin su, nadir balık.", "Nadir türler defterde altı balık olunca başlar; destansılar 24'ten, efsaneviler 70'ten sonra."],
+      ["Her av ölçülür.", "Her tür senin rekor boyunu tutar. Geçersen seans sonunda kovayı açınca işaretlenir."],
+      ["Saat önemli.", "Kimi balık şafakta gelir, kimi akşamüstü; kimi yalnız gece hâlâ çalışana."],
     ],
     aksam: ["Akşamüstü olta atılır.", "Gelen balık, saate ve seansın nasıl geçtiğine bağlı."],
     yokH: "Bilerek yok.",
@@ -153,7 +157,7 @@ const METIN = {
     ],
     sonH: "Otur. Tekne seni bekliyor.",
     sonP: "Kertik, Google Play'de kapalı betada.",
-    gizlilik: "Gizlilik", studyo: "Günay Studio", kaynak: "Sayfa kaynağı",
+    gizlilik: "Gizlilik", studyo: "Günay Studio", imza: "<b>Günay Studio</b> yapımı", kaynak: "Sayfa kaynağı",
     ithaf: "Kardeşim Ahmet Latif Günay'a.",
     telif: "© 2026 Yusuf Günay",
   },
@@ -184,6 +188,7 @@ function jsonLd(t) {
             : "Google Play kapalı betası boyunca ücretsiz. Yayında: 14 gün her şey açık ve ücretsiz, sonra tek seferlik satın alma. Abonelik ve reklam yok.",
         },
         author: { "@type": "Person", name: "Yusuf Günay", url: "https://github.com/yusufgunay-esq" },
+        publisher: { "@type": "Organization", name: "Günay Studio", url: STUDYO },
         featureList: t.lang === "en"
           ? ["Stopwatch and pomodoro", "Asks about long breaks instead of counting them as work", "Tasks with a third state: didn't happen, kept with its reason", "Every record editable minute by minute", "Each session shown as a voyage at sea with a catch book", "Home screen widgets", "Works offline, no account"]
           : ["Kronometre ve pomodoro", "Uzun molayı çalışma saymak yerine sorar", "Görevlerde üçüncü durum: olmadı, nedeniyle kayıtta", "Her kayıt dakika dakika düzeltilebilir", "Her seans av defteri olan bir deniz seferi", "Ana ekran widget'ları", "Çevrimdışı çalışır, hesap gerekmez"],
@@ -336,10 +341,20 @@ ${jsonLd(t)}
       <div class="bas r">
         <h2>${t.avH}</h2>
         <p>${t.avP}</p>
-        <p class="balik-sayi">${t.avSayi}</p>
+        <p class="balik-sayi">${t.avNot}</p>
       </div>
-      <ul class="baliklar">
-        ${t.baliklar.map(([d, ad, en, s]) => `<li class="balik r"><img src="${k}assets/img/balik-${d}.webp" width="384" height="160" alt="" loading="lazy" decoding="async"><b lang="tr">${ad}</b>${en ? `<em>${en}</em>` : ""}<span>${s}</span></li>`).join("\n        ")}
+      <div class="defter">
+        ${KATMAN.map(([renk, turler, tutulan], i) => `<div class="katman r" style="--k:${renk}">
+          <p class="katman__bas"><b>${t.katmanAd[i]}</b><span>${tutulan}/${turler.length}</span></p>
+          <ul class="turler">
+            ${turler.map((kd, j) => j < tutulan
+              ? `<li class="tur"><img src="${k}assets/img/tur-${kd}.webp" width="256" height="101" alt="" loading="lazy" decoding="async"><span>${t.turAd[kd]}</span></li>`
+              : `<li class="tur gizli"><img src="${k}assets/img/tur-${kd}.webp" width="256" height="101" alt="" loading="lazy" decoding="async"><span>?</span></li>`).join("\n            ")}
+          </ul>
+        </div>`).join("\n        ")}
+      </div>
+      <ul class="av-kural">
+        ${t.avKural.map(([b, p]) => `<li class="r"><b>${b}</b><span>${p}</span></li>`).join("\n        ")}
       </ul>
     </div>
   </section>
@@ -381,11 +396,13 @@ ${jsonLd(t)}
     <h2 class="r">${t.sonH}</h2>
     <p class="durum">${t.sonP}</p>
     <div class="son__alt">
-      <p class="ithaf">${t.ithaf}</p>
+      <div>
+        <a class="imza" href="${STUDYO}"><img src="${k}assets/img/gunay-studio.svg" width="28" height="28" alt=""><span>${t.imza}</span></a>
+        <p class="ithaf">${t.ithaf}</p>
+      </div>
       <nav aria-label="${t.lang === "en" ? "Footer" : "Alt bilgi"}">
         <a href="${k}privacy/">${t.gizlilik}</a>
         <a href="${t.lang === "en" ? "tr/" : "../"}" hreflang="${t.digerDil}" lang="${t.digerDil}">${t.digerAd}</a>
-        <a href="${STUDYO}">${t.studyo}</a>
         <a href="${DEPO}">${t.kaynak}</a>
         <span>${t.telif}</span>
       </nav>

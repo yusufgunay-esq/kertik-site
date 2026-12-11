@@ -306,22 +306,33 @@ h3 { font-size: 24px; line-height: 1.2; }
 
 /* Catch book */
 .balik-sayi { margin-top: 18px; font-size: 15px; color: var(--yazi-2); font-variant-numeric: tabular-nums; }
-.baliklar { list-style: none; padding: 0; margin: 48px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.balik {
+/* The book is always a paper page, in dark mode too: the plates are painted on paper. */
+.defter {
+  margin: 48px 0 0; padding: clamp(20px, 3vw, 36px); display: grid; gap: 26px;
   background: var(--kagit); color: var(--murekkep);
-  border-radius: 18px; padding: 20px 20px 22px; border: 1px solid rgba(26, 31, 58, .1);
+  border-radius: 20px; border: 1px solid rgba(26, 31, 58, .1);
 }
-.balik img { width: 100%; aspect-ratio: 384 / 160; object-fit: contain; margin: 0 0 14px; }
-.balik b { display: block; font: 420 21px/1.2 var(--serif); }
-.balik em { display: block; font-style: normal; font-size: 14px; color: #5A5A70; margin-top: 2px; }
-.balik span { display: block; margin-top: 10px; font-size: 15px; line-height: 1.5; color: #3A3B55; }
-@media (max-width: 960px) { .baliklar { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) {
-  .baliklar { grid-template-columns: 1fr; gap: 12px; }
-  .balik { display: grid; grid-template-columns: 112px 1fr; column-gap: 14px; align-items: start; padding: 16px; }
-  .balik img { grid-row: 1 / 4; margin: 4px 0 0; }
-  .balik span { margin-top: 6px; }
+.katman { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 20px; align-items: start; }
+.katman + .katman { border-top: 1px solid rgba(26, 31, 58, .12); padding-top: 24px; }
+.katman__bas { margin: 0; }
+.katman__bas b { display: flex; align-items: center; gap: 10px; font: 420 22px/1.2 var(--serif); }
+.katman__bas b::before { content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--k); }
+.katman__bas span { display: block; margin: 4px 0 0 20px; font-size: 14px; color: #4B4C66; font-variant-numeric: tabular-nums; }
+.turler { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 14px 16px; }
+.tur img { width: 100%; height: auto; aspect-ratio: 256 / 101; object-fit: contain; }
+.tur span { display: block; margin-top: 4px; font-size: 14px; line-height: 1.3; color: #1A1F3A; }
+.tur.gizli img { filter: brightness(0); opacity: .13; }
+.tur.gizli span { color: #4B4C66; }
+.av-kural { list-style: none; padding: 0; margin: 40px 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.av-kural b { display: block; font: 420 21px/1.25 var(--serif); margin-bottom: 8px; }
+.av-kural span { display: block; font-size: 16px; line-height: 1.55; color: var(--yazi-2); }
+@media (max-width: 760px) {
+  .katman { grid-template-columns: 1fr; gap: 12px; }
+  .katman__bas { display: flex; align-items: baseline; gap: 10px; }
+  .katman__bas span { margin: 0; }
+  .av-kural { grid-template-columns: 1fr; gap: 20px; }
 }
+@media (max-width: 420px) { .turler { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; } .tur span { font-size: 13px; } }
 
 /* Deliberately missing + price */
 .yok { list-style: none; padding: 0; margin: 44px 0 0; display: flex; flex-wrap: wrap; gap: 12px; }
@@ -376,6 +387,10 @@ h3 { font-size: 24px; line-height: 1.2; }
 .son__alt nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .son__alt a { text-decoration: none; padding: 6px 0; }
 .son__alt a:hover { color: var(--kagit); text-decoration: underline; text-underline-offset: 4px; }
+.imza { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 14px; color: #F5EEE2; font-size: 16px; text-decoration: none; }
+.imza img { width: 28px; height: 28px; }
+.imza b { font: 500 19px/1 var(--serif); }
+.imza:hover span { text-decoration: underline; text-underline-offset: 5px; }
 .ithaf { font: italic 420 17px/1.4 var(--serif); color: #E7DFEC; }
 
 /* Reveal: content is visible without JS; JS only adds the gentle rise. */

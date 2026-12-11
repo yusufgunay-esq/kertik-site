@@ -24,8 +24,8 @@ and all of it gets written down as work. **Kertik writes down what actually happ
   isn't deleted; it keeps its reason (no time, no energy, something came up) and can move to tomorrow.
 - **A voyage, not a streak.** Start a session and a boat slips its rope at the jetty. Stay with it
   and the sails fill. Near the end a line goes out, and whatever bites goes into your catch book:
-  Aegean fish and a few tale fish that only come to honest hours, like the Notch sea bass that
-  comes to sessions where every break ended on time.
+  26 Aegean species in four tiers, from common to legendary. Rarer water opens only as your route
+  grows, every species keeps your record length, and some fish only come at dawn, dusk or night.
 - **Deliberately missing:** streaks, badges, points, motivational nagging, ads, subscriptions,
   accounts. It works offline.
 
@@ -63,6 +63,7 @@ the site; the app source lives in a private repository.
 | `404.html` | Branded not-found page, `noindex` |
 | `assets/css/site.css` | The app's own palette (night `#1A1F4E`, apricot horizon, barbun coral `#E8533A`, paper and ink), light and dark |
 | `assets/js/site.js` | One scroll clock for the sky, the notch ruler and the header; the honest-record demo |
+| `assets/img/tur-*` | The 26 species plates from the app's catch book (watercolour and ink) |
 | `assets/img/deniz-*` | Frames rendered by the app's own sea engine at dawn, noon, dusk and night, wide and portrait |
 | `assets/fonts/` | The app's serif (Newsreader, SIL OFL 1.1), `latin` + `latin-ext` WOFF2 so Turkish glyphs are right |
 | `araclar/og.cjs` | Renders the two 1200x630 share cards |
