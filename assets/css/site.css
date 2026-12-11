@@ -226,6 +226,8 @@ h3 { font-size: 24px; line-height: 1.2; }
 }
 .pencere__not strong { display: block; font: 420 22px/1.25 var(--serif); }
 .pencere__not span { display: block; margin-top: 6px; font-size: 15px; color: var(--yazi-2); }
+/* Portrait frames keep the boat in the lower third, so the note moves up into the sky. */
+@media (max-aspect-ratio: 4/5) { .pencere__not { top: 28px; bottom: auto; right: var(--kenar); } }
 
 /* The honest record demo */
 .kayit {
