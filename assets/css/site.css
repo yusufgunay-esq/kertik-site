@@ -137,7 +137,7 @@ a { color: inherit; }
   max-width: 1240px; margin: 0 auto; padding: 14px var(--kenar);
 }
 .marka { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.marka img { width: 34px; height: 34px; border-radius: 9px; }
+.marka img { width: 34px; height: 34px; }
 .marka span { font: 500 23px/1 var(--serif); letter-spacing: .005em; }
 .marka img { transition: transform .25s ease; }
 .marka:hover img { transform: rotate(-6deg); }

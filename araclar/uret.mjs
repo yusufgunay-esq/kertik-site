@@ -264,7 +264,7 @@ ${jsonLd(t)}
 <header class="ust">
   <div class="ust__ic">
     <a class="marka" href="./" aria-label="Kertik">
-      <img src="${k}assets/img/icon-192.png" width="34" height="34" alt="">
+      <picture><source srcset="${k}assets/img/isaret-koyu.svg" media="(prefers-color-scheme: dark)"><img src="${k}assets/img/isaret-acik.svg" width="34" height="34" alt=""></picture>
       <span>Kertik</span>
     </a>
     <nav class="gez" aria-label="${t.lang === "en" ? "Sections" : "Bölümler"}">
