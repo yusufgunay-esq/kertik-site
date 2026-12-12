@@ -8,10 +8,10 @@ const KOK = join(dirname(fileURLToPath(import.meta.url)), "..");
 const URL = "https://yusufgunay-esq.github.io/kertik-site/";
 const STUDYO = "https://yusufgunay-esq.github.io/";
 const KATMAN = [
-  ["#8298A2", ["sardalya", "kefal", "izmarit", "uskumru", "istavrit", "isparoz", "kupez", "mirmir"], 8],
-  ["#2E96B4", ["cipura", "levrek", "barbun", "zargana", "sinarit", "kirlangic", "karagoz"], 5],
-  ["#D96034", ["palamut", "lufer", "mercan", "iskorpit", "fener", "orfoz"], 2],
-  ["#DF9E28", ["kilic", "aybaligi", "vatoz", "akya", "lahos"], 0],
+  ["#8298A2", ["sardalya", "kefal", "izmarit", "uskumru", "istavrit", "isparoz", "kupez", "mirmir", "melanur", "salpa", "gunbaligi"], 8],
+  ["#2E96B4", ["cipura", "levrek", "barbun", "zargana", "sinarit", "kirlangic", "karagoz", "eskina", "iskarmoz"], 5],
+  ["#D96034", ["palamut", "lufer", "mercan", "iskorpit", "fener", "orfoz", "muren", "dulger"], 2],
+  ["#DF9E28", ["kilic", "aybaligi", "vatoz", "akya", "lahos", "orkinos"], 0],
 ];
 const DEPO = "https://github.com/yusufgunay-esq/kertik-site";
 const BUGUN = new Date().toISOString().slice(0, 10);
@@ -59,10 +59,10 @@ const METIN = {
       ["Catch", "Finish, and whatever bites goes into your catch book."],
     ],
     avH: "A catch book<br>to fill, fish by fish.",
-    avP: "Twenty-six Aegean species in four tiers, from common to legendary. The deeper tiers open only as your route across the Aegean grows, so the book can't be finished in a week.",
+    avP: "Thirty-four Aegean species in four tiers, from common to legendary. The deeper tiers open only as your route across the Aegean grows, so the book can't be finished in a week.",
     avNot: "An example book. The grey ones are still out there.",
     katmanAd: ["Common", "Rare", "Epic", "Legendary"],
-    turAd: { sardalya: "Sardine", kefal: "Grey mullet", izmarit: "Picarel", uskumru: "Mackerel", istavrit: "Horse mackerel", isparoz: "Annular bream", kupez: "Bogue", mirmir: "Sand steenbras", cipura: "Gilt-head bream", levrek: "Sea bass", barbun: "Red mullet", zargana: "Garfish", kirlangic: "Tub gurnard", sinarit: "Dentex", karagoz: "Two-banded bream", mercan: "Pandora", palamut: "Bonito", iskorpit: "Scorpionfish", fener: "Anglerfish", lufer: "Bluefish", orfoz: "Grouper", kilic: "Swordfish", aybaligi: "Sunfish", vatoz: "Stingray", akya: "Leerfish", lahos: "Goldblotch grouper" },
+    turAd: { sardalya: "Sardine", kefal: "Grey mullet", izmarit: "Picarel", uskumru: "Mackerel", istavrit: "Horse mackerel", isparoz: "Annular bream", kupez: "Bogue", mirmir: "Sand steenbras", cipura: "Gilt-head bream", levrek: "Sea bass", barbun: "Red mullet", zargana: "Garfish", kirlangic: "Tub gurnard", sinarit: "Dentex", karagoz: "Two-banded bream", mercan: "Pandora", palamut: "Bonito", iskorpit: "Scorpionfish", fener: "Anglerfish", lufer: "Bluefish", orfoz: "Grouper", kilic: "Swordfish", aybaligi: "Sunfish", vatoz: "Stingray", akya: "Leerfish", lahos: "Goldblotch grouper", melanur: "Saddled bream", salpa: "Salema", gunbaligi: "Rainbow wrasse", eskina: "Brown meagre", iskarmoz: "Barracuda", muren: "Moray", dulger: "John Dory", orkinos: "Bluefin tuna" },
     avKural: [
       ["Deeper water, rarer fish.", "Rare species start once six fish are in the book, epic ones after 24, legendary ones after 70."],
       ["Every catch is measured.", "Each species keeps your record length. Beat it and the bucket marks it when you open it after the session."],
@@ -130,10 +130,10 @@ const METIN = {
       ["Av", "Seansı bitir, oltaya ne geldiyse av defterine girer."],
     ],
     avH: "Balık balık dolan<br>bir av defteri.",
-    avP: "Dört katmanda yirmi altı Ege türü: yaygından efsaneviye. Derin katmanlar ancak Ege'deki rotan uzadıkça açılır; defter bir haftada bitmez.",
+    avP: "Dört katmanda otuz dört Ege türü: yaygından efsaneviye. Derin katmanlar ancak Ege'deki rotan uzadıkça açılır; defter bir haftada bitmez.",
     avNot: "Örnek bir defter. Gri olanlar hâlâ denizde.",
     katmanAd: ["Yaygın", "Nadir", "Destansı", "Efsanevi"],
-    turAd: { sardalya: "Gümüş Sardalya", kefal: "Kıyı Kefali", izmarit: "Ege İzmariti", uskumru: "Çizgili Uskumru", istavrit: "Ege İstavriti", isparoz: "Çizgili İsparoz", kupez: "Küpeşte Küpez", mirmir: "Kumsal Mırmırı", cipura: "Altınkaş Çipura", levrek: "Ege Levreği", barbun: "Kızıl Barbun", zargana: "Gümüş Zargana", kirlangic: "Mavi Kırlangıç", sinarit: "Ege Sinariti", karagoz: "Kara Karagöz", mercan: "Derin Su Mercanı", palamut: "Açık Deniz Palamutu", iskorpit: "Kaya İskorpiti", fener: "Derin Fener Balığı", lufer: "Boğaz Lüferi", orfoz: "Kayalık Orfozu", kilic: "Ege Kılıç Balığı", aybaligi: "Gümüş Ay Balığı", vatoz: "Derin Su Vatozu", akya: "Açık Su Akyası", lahos: "Mercan Lahozu" },
+    turAd: { sardalya: "Gümüş Sardalya", kefal: "Kıyı Kefali", izmarit: "Ege İzmariti", uskumru: "Çizgili Uskumru", istavrit: "Ege İstavriti", isparoz: "Çizgili İsparoz", kupez: "Küpeşte Küpez", mirmir: "Kumsal Mırmırı", cipura: "Altınkaş Çipura", levrek: "Ege Levreği", barbun: "Kızıl Barbun", zargana: "Gümüş Zargana", kirlangic: "Mavi Kırlangıç", sinarit: "Ege Sinariti", karagoz: "Kara Karagöz", mercan: "Derin Su Mercanı", palamut: "Açık Deniz Palamutu", iskorpit: "Kaya İskorpiti", fener: "Derin Fener Balığı", lufer: "Boğaz Lüferi", orfoz: "Kayalık Orfozu", kilic: "Ege Kılıç Balığı", aybaligi: "Gümüş Ay Balığı", vatoz: "Derin Su Vatozu", akya: "Açık Su Akyası", lahos: "Mercan Lahozu", melanur: "Kara Kuyruk Melanur", salpa: "Altın Çizgili Salpa", gunbaligi: "Ebruli Gün Balığı", eskina: "Kambur Eşkina", iskarmoz: "Sivri İskarmoz", muren: "Benekli Müren", dulger: "Mühürlü Dülger", orkinos: "Mavi Yüzgeçli Orkinos" },
     avKural: [
       ["Derin su, nadir balık.", "Nadir türler defterde altı balık olunca başlar; destansılar 24'ten, efsaneviler 70'ten sonra."],
       ["Her av ölçülür.", "Her tür senin rekor boyunu tutar. Geçersen seans sonunda kovayı açınca işaretlenir."],
