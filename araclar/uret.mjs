@@ -238,7 +238,6 @@ function sayfa(t) {
 <meta name="twitter:description" content="${esc(t.aciklama)}">
 <meta name="twitter:image" content="${URL}assets/img/og-${t.lang}.jpg">
 <link rel="icon" href="${k}assets/img/favicon-32.png" sizes="32x32">
-<link rel="icon" href="${k}assets/img/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${k}assets/img/apple-touch-icon.png">
 <link rel="manifest" href="${k}site.webmanifest">
 <link rel="preload" href="${k}assets/fonts/kertik-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -264,7 +263,7 @@ ${jsonLd(t)}
 <header class="ust">
   <div class="ust__ic">
     <a class="marka" href="./" aria-label="Kertik">
-      <picture><source srcset="${k}assets/img/isaret-koyu.svg" media="(prefers-color-scheme: dark)"><img src="${k}assets/img/isaret-acik.svg" width="34" height="34" alt=""></picture>
+      <img src="${k}assets/img/icon-192.png" width="34" height="34" alt="">
       <span>Kertik</span>
     </a>
     <nav class="gez" aria-label="${t.lang === "en" ? "Sections" : "Bölümler"}">
