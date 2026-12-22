@@ -31,35 +31,61 @@
 <main class="duz"><div class="ic">
   <a class="geri" href="../">Kertik</a>
   <h1>Gizlilik Politikası ve Kullanım Koşulları / Privacy Policy & Terms</h1>
-  <p><strong>Son Güncelleme / Last Updated:</strong> 17 Ağustos 2026</p>
+  <p><strong>Son Güncelleme / Last Updated:</strong> 22 Aralık 2026 / 22 December 2026</p>
   <hr>
   <section lang="tr">
   <h2>Türkçe (TR)</h2>
-  <h3>1. Temel İlke: Sıfır Veri Toplama</h3>
-  <p><strong>Kertik</strong>, kullanıcı gizliliğine mutlak saygı ilkesiyle tasarlanmıştır. Uygulamanın geliştiricisine ait herhangi bir sunucu veya veritabanı bulunmamaktadır.</p>
+  <h3>1. Kayıtların telefonunda durur</h3>
   <ul>
-    <li><strong>Kişisel Veri:</strong> Adınız, e-postanız, kimliğiniz, konumunuz veya IP adresiniz asla toplanmaz ve işlenmez.</li>
-    <li><strong>Kullanım Verisi & Telemetri:</strong> Sayaç süreleriniz, görev notlarınız veya kullanım alışkanlıklarınız takip edilmez.</li>
-    <li><strong>İzleyiciler ve Reklam:</strong> Uygulamada hiçbir üçüncü taraf analitik aracı veya reklam SDK'sı bulunmamaktadır.</li>
+    <li>Seansların, görevlerin, notların ve ayarların telefonunun belleğinde saklanır. Hesap açılmaz; ad, e-posta, konum istenmez.</li>
+    <li>Uygulamada reklam, izleyici ya da analitik aracı yoktur.</li>
   </ul>
-  <h3>2. Veri Depolama ve Güvenlik</h3>
+  <h3>2. Eşitleme isteğe bağlıdır ve şifrelidir</h3>
   <ul>
-    <li><strong>Yerel Depolama (Cihazınızda):</strong> Oluşturduğunuz tüm seans kayıtları, görevler ve ayarlar yalnızca kendi cihazınızın yerel hafızasında saklanır.</li>
-    <li><strong>İsteğe Bağlı Google Drive Senkronizasyonu:</strong> Senkronizasyon açıldığında verileriniz yalnızca kişisel Google Drive alanınızda saklanır. Geliştirici dahil kimse erişemez.</li>
+    <li>Eşitlemeyi sen açmadıkça kayıtların telefondan çıkmaz.</li>
+    <li>Açarsan kayıtların önce telefonunda şifrelenir (AES-GCM), sonra Kertik'in Cloudflare üzerindeki sunucusuna gönderilir. Sunucuda şifreli paket, rastgele bir kasa numarası ve son yazım zamanı durur. Paketin içindekini biz okuyamayız; anahtar senin cihazlarında kalır.</li>
+    <li>Tek istisna eşlemedir: yeni bir cihazı kodla bağlarken anahtar, kod kullanılana kadar ve en çok 10 dakika geçerli olmak üzere sunucuda bekler. Kullanılan kod silinir.</li>
+    <li>Kertik Tam'ı satın aldıysan ve eşitleme açıksa, satın almanın diğer cihazlarında da tanınması için Google Play satın alma belirteci sunucuda doğrulanır. Kart bilgin bize hiç ulaşmaz.</li>
+    <li>Bağlantı kurulurken IP adresin, her internet isteğinde olduğu gibi barındırma sağlayıcısına görünür; kasa kaydına yazılmaz.</li>
   </ul>
-  <h3>3. Geliştirici</h3>
-  <p><strong>Geliştirici:</strong> Yusuf GÜNAY</p>
+  <h3>3. Silme ve yedek</h3>
+  <ul>
+    <li>Eşitlemeyi kapatınca anahtar o telefondan silinir. Sunucudaki şifreli paketin de silinmesini istersen, eşitlemeyi kapatmadan önce Google Play sayfasındaki geliştirici iletişim adresinden yaz.</li>
+    <li>Kayıtlarını istediğin an dosya olarak dışa aktarabilirsin. Eşitleme kapalıyken telefon değişiminde yedek almak sana düşer.</li>
+  </ul>
+  <h3>4. Koşullar</h3>
+  <ul>
+    <li>Kertik kişisel verimlilik aracı olarak olduğu gibi sunulur.</li>
+  </ul>
   </section>
   <hr>
+  <section lang="en">
   <h2>English (EN)</h2>
-  <h3>1. Core Principle: Zero Data Collection</h3>
-  <p><strong>Kertik</strong> is built with an absolute commitment to user privacy. We do not operate any backend servers or external databases.</p>
+  <h3>1. Your records stay on your phone</h3>
   <ul>
-    <li><strong>Personal Data:</strong> Never collected, processed, or transmitted.</li>
-    <li><strong>Usage & Telemetry:</strong> Zero analytics SDKs, zero trackers, and zero advertisements.</li>
+    <li>Sessions, tasks, notes and settings are stored on your device. There is no account, and Kertik never asks for your name, email or location.</li>
+    <li>The app contains no ads, trackers or analytics.</li>
   </ul>
-  <h3>2. Developer</h3>
-  <p><strong>Developer:</strong> Yusuf GÜNAY</p>
+  <h3>2. Sync is optional and encrypted</h3>
+  <ul>
+    <li>Your records never leave the phone unless you turn sync on.</li>
+    <li>When you do, they are encrypted on your phone first (AES-GCM) and then sent to Kertik's server, hosted on Cloudflare. The server holds the encrypted package, a random vault number and the time of the last write. We cannot read what is inside; the key stays on your devices.</li>
+    <li>Pairing is the one exception: when you link a new device with a code, the key waits on the server until the code is used, and is valid for at most 10 minutes. A used code is deleted.</li>
+    <li>If you bought Kertik Tam and sync is on, the Google Play purchase token is verified on the server so your other devices recognise the purchase. We never receive your card details.</li>
+    <li>As with any internet request, your IP address is visible to the hosting provider while connecting. It is not written to the vault.</li>
+  </ul>
+  <h3>3. Deletion and backup</h3>
+  <ul>
+    <li>Turning sync off deletes the key from that phone. If you also want the encrypted package removed from the server, write to the developer contact on the Google Play page before turning sync off.</li>
+    <li>You can export your records as a file at any time. With sync off, backing up before changing phones is up to you.</li>
+  </ul>
+  <h3>4. Terms</h3>
+  <ul>
+    <li>Kertik is a personal productivity tool, provided as is.</li>
+  </ul>
+  </section>
+  <hr>
+  <p><strong>Geliştirici / Developer:</strong> Yusuf GÜNAY</p>
 </div></main>
 </body>
 </html>
