@@ -402,6 +402,7 @@ ${jsonLd(t)}
       <nav aria-label="${t.lang === "en" ? "Footer" : "Alt bilgi"}">
         <a href="${k}privacy/">${t.gizlilik}</a>
         <a href="${t.lang === "en" ? "tr/" : "../"}" hreflang="${t.digerDil}" lang="${t.digerDil}">${t.digerAd}</a>
+        <a href="https://yusufgunay-esq.github.io/sumru-site/${t.lang === "en" ? "" : "tr/"}">${t.lang === "en" ? "Our Windows browser" : "Windows tarayıcımız"}</a>
         <a href="${DEPO}">${t.kaynak}</a>
         <span>${t.telif}</span>
       </nav>
